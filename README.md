@@ -137,7 +137,7 @@ flowchart LR
 **You'll need:** [Node.js 18+](https://nodejs.org) and a free [Gemini API key](https://aistudio.google.com/apikey). A free [Groq key](https://console.groq.com/keys) is recommended as a backup.
 
 ```bash
-git clone <YOUR-REPO-URL>
+git clone https://github.com/ishmal-codes/Restaurant-chatbot-automation
 cd restaurant-chatbot
 cp .env.example .env        # Windows: copy .env.example .env
 # Open .env and add GEMINI_API_KEY (and GROQ_API_KEY)
