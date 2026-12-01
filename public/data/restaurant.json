@@ -1,0 +1,93 @@
+{
+  "name": "Karachi Karahi House",
+  "tagline": "Karahi cooked to order, on a live flame.",
+  "about": "A family restaurant on Tariq Road serving wok-fired karahi, charcoal BBQ and fresh naan since 2009. (Dummy data for demo purposes.)",
+  "timezone": "Asia/Karachi",
+  "contact": {
+    "phone": "+92 300 0000000",
+    "whatsapp": "923000000000",
+    "address": "Plot 12, Tariq Road, Karachi (dummy address)"
+  },
+  "hours": {
+    "mon": ["13:00", "01:00"],
+    "tue": ["13:00", "01:00"],
+    "wed": ["13:00", "01:00"],
+    "thu": ["13:00", "01:00"],
+    "fri": ["13:00", "02:00"],
+    "sat": ["13:00", "02:00"],
+    "sun": ["13:00", "01:00"]
+  },
+  "delivery": {
+    "radius_km": 6,
+    "fee": 150,
+    "free_above": 2000,
+    "minimum_order": 800,
+    "eta_minutes": "35-45",
+    "note": "Karahi is cooked fresh, so add about 10 extra minutes at peak dinner time."
+  },
+  "payment": ["Cash on delivery", "EasyPaisa / JazzCash", "Card at the restaurant"],
+  "menu": [
+    {
+      "category": "Karahi",
+      "items": [
+        { "name": "Mutton Karahi", "description": "Tender mutton, tomato, green chilli, ginger", "prices": { "Half": 1800, "Full": 3400 } },
+        { "name": "Chicken Karahi", "description": "The house favourite, medium spice", "prices": { "Half": 1200, "Full": 2200 } },
+        { "name": "Namkeen Chicken Karahi", "description": "White karahi with black pepper, no tomato", "prices": { "Half": 1300, "Full": 2400 } }
+      ]
+    },
+    {
+      "category": "BBQ",
+      "items": [
+        { "name": "Seekh Kebab", "description": "6 pieces, charcoal grilled", "price": 650 },
+        { "name": "Chicken Boti", "description": "8 pieces, red masala marinade", "price": 900 },
+        { "name": "Malai Boti", "description": "8 pieces, creamy and mild", "price": 1000 },
+        { "name": "Mutton Chops", "description": "4 pieces, with mint chutney", "price": 1600 }
+      ]
+    },
+    {
+      "category": "Rice and daal",
+      "items": [
+        { "name": "Kabuli Pulao", "description": "Plate, with carrots and raisins", "price": 450 },
+        { "name": "Chicken Biryani", "description": "Plate, with raita", "price": 420 },
+        { "name": "Daal Mash", "description": "Slow cooked, butter tarka", "price": 350 }
+      ]
+    },
+    {
+      "category": "Bread and sides",
+      "items": [
+        { "name": "Naan", "price": 40 },
+        { "name": "Roghni Naan", "description": "Sesame topped", "price": 90 },
+        { "name": "Tandoori Roti", "price": 30 },
+        { "name": "Raita", "price": 80 }
+      ]
+    },
+    {
+      "category": "Drinks and sweets",
+      "items": [
+        { "name": "Soft drink", "description": "345 ml", "price": 100 },
+        { "name": "Mint margarita", "price": 220 },
+        { "name": "Lassi", "description": "Sweet or salty", "price": 200 },
+        { "name": "Doodh patti chai", "price": 120 },
+        { "name": "Gulab jamun", "description": "2 pieces", "price": 180 },
+        { "name": "Kheer", "price": 200 }
+      ]
+    }
+  ],
+  "deals": [
+    { "name": "Family deal", "includes": "Chicken Karahi (Full), 6 Naan, Raita, 4 soft drinks", "price": 3100 },
+    { "name": "BBQ night", "includes": "Seekh Kebab, Chicken Boti, 4 Naan, Raita", "price": 2000 }
+  ],
+  "faqs": [
+    "Family seating and a separate prayer area are available.",
+    "Parking is available outside and on the side street.",
+    "All meat is halal.",
+    "Table reservations are taken for groups of 6 or more, by phone only.",
+    "Allergies: the assistant cannot promise anything, customers must ask the staff directly."
+  ],
+  "chatbot": {
+    "assistant_name": "Karahi House assistant",
+    "greeting": "Assalam-o-Alaikum! Karachi Karahi House mein khush aamdeed. Menu dekhna hai, order karna hai, ya koi sawal hai?",
+    "teaser": "Menu, timing ya order, kuch bhi poochein.",
+    "quick_replies": ["Menu dikhao", "Aaj kya khayen?", "Delivery karte hain?", "Timing kya hai?"]
+  }
+}

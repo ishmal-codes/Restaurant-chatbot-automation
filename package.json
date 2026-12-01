@@ -1,0 +1,10 @@
+{
+  "name": "restaurant-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restaurant website with a live AI chatbot. Runs locally, on Vercel, or on Netlify.",
+  "scripts": {
+    "start": "node dev-server.js"
+  },
+  "engines": { "node": ">=18" }
+}

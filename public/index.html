@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karachi Karahi House</title>
+<meta name="description" content="Wok-fired karahi, charcoal BBQ and fresh naan in Karachi. Demo website with dummy data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top" id="brand">Karachi Karahi House</a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <button class="btn btn-small" type="button" data-open-chat>Ask the assistant</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="status" id="status" hidden><span class="dot"></span><span id="status-text"></span></p>
+      <h1 id="tagline">Karahi cooked to order.</h1>
+      <p class="lead" id="about"></p>
+      <div class="actions">
+        <a class="btn" href="#menu">See the menu</a>
+        <button class="btn btn-ghost" type="button" data-open-chat>Order with the assistant</button>
+      </div>
+    </div>
+
+    <svg class="hero-art" viewBox="0 0 520 440" role="img" aria-label="A karahi of chicken curry over a flame">
+      <circle cx="260" cy="215" r="196" fill="#F0A92E"/>
+      <g>
+        <path d="M0 0C-16-24-2-44 4-66C22-42 26-18 14 0Z" transform="translate(170 396)" fill="#C2331F"/>
+        <path d="M0 0C-16-24-2-44 4-66C22-42 26-18 14 0Z" transform="translate(222 400) scale(1.1)" fill="#E0562F"/>
+        <path d="M0 0C-16-24-2-44 4-66C22-42 26-18 14 0Z" transform="translate(272 398) scale(1.05)" fill="#C2331F"/>
+        <path d="M0 0C-16-24-2-44 4-66C22-42 26-18 14 0Z" transform="translate(322 400)" fill="#E0562F"/>
+        <path d="M0 0C-9-14-1-26 3-40C13-25 15-10 8 0Z" transform="translate(230 398)" fill="#F7D58A"/>
+        <path d="M0 0C-9-14-1-26 3-40C13-25 15-10 8 0Z" transform="translate(284 396)" fill="#F7D58A"/>
+      </g>
+      <ellipse cx="46" cy="214" rx="22" ry="26" fill="none" stroke="#26231F" stroke-width="10"/>
+      <ellipse cx="474" cy="214" rx="22" ry="26" fill="none" stroke="#26231F" stroke-width="10"/>
+      <path d="M62 196C62 318 150 352 260 352C370 352 458 318 458 196Z" fill="#26231F"/>
+      <path d="M96 244C110 290 160 322 220 334" stroke="#4A453F" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="260" cy="196" rx="198" ry="38" fill="#3A3631"/>
+      <ellipse cx="260" cy="199" rx="180" ry="30" fill="#8E2417"/>
+      <ellipse cx="260" cy="200" rx="176" ry="27" fill="#C2331F"/>
+      <ellipse cx="238" cy="195" rx="92" ry="11" fill="#E0562F" opacity=".7"/>
+      <g fill="#D9A25A">
+        <ellipse cx="190" cy="200" rx="24" ry="12" transform="rotate(-12 190 200)"/>
+        <ellipse cx="262" cy="208" rx="26" ry="12" transform="rotate(8 262 208)"/>
+        <ellipse cx="328" cy="198" rx="22" ry="11" transform="rotate(-6 328 198)"/>
+        <ellipse cx="226" cy="186" rx="18" ry="9" transform="rotate(14 226 186)"/>
+      </g>
+      <g fill="#5E9F4E">
+        <rect x="205" y="212" width="36" height="7" rx="3.5" transform="rotate(-18 223 215)"/>
+        <rect x="290" y="190" width="34" height="7" rx="3.5" transform="rotate(22 307 193)"/>
+        <rect x="150" y="190" width="30" height="7" rx="3.5" transform="rotate(30 165 193)"/>
+        <rect x="345" y="210" width="30" height="7" rx="3.5" transform="rotate(-24 360 213)"/>
+      </g>
+      <g fill="#F7D58A">
+        <rect x="244" y="190" width="22" height="4" rx="2" transform="rotate(-30 255 192)"/>
+        <rect x="300" y="214" width="22" height="4" rx="2" transform="rotate(18 311 216)"/>
+        <rect x="168" y="214" width="20" height="4" rx="2" transform="rotate(-10 178 216)"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
+        <path class="steam s1" d="M214 150c-14-18 14-30 0-50"/>
+        <path class="steam s2" d="M262 140c-14-18 14-30 0-50"/>
+        <path class="steam s3" d="M310 150c-14-18 14-30 0-50"/>
+      </g>
+    </svg>
+  </section>
+
+  <section class="deals" id="deals" hidden aria-label="Deals"></section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <h2>Menu</h2>
+      <nav class="jump" id="jump" aria-label="Menu categories"></nav>
+      <div class="cats" id="cats"><p class="note" id="menu-fallback">Loading the menu…</p></div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <h2>Opening hours</h2>
+        <dl class="hours" id="hours"></dl>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <p id="address"></p>
+        <p><a id="phone" href="#"></a></p>
+        <p><a class="btn btn-saffron" id="wa" href="#" target="_blank" rel="noopener">Message on WhatsApp</a></p>
+      </div>
+      <div>
+        <h2>Delivery and payment</h2>
+        <p id="delivery"></p>
+        <p id="payment"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Demo website. All names, prices, numbers and addresses are dummy data.</p>
+</footer>
+
+<script src="/js/site.js"></script>
+<!-- The chatbot. On ANY other website, this one line is all you need (see README). -->
+<script src="/widget/chatbot-widget.js" defer></script>
+</body>
+</html>
